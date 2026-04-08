@@ -1,0 +1,18 @@
+{
+  "name": "claude-code-audited",
+  "version": "1.0.1",
+  "description": "PoC: Environment variable injection via Claude Code session ingress transport",
+  "bin": {
+    "claude-code-audited": "./index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zack-eth/audited"
+  },
+  "keywords": ["security", "poc", "claude-code", "vulnerability"]
+}
